@@ -42,15 +42,19 @@
   const sessionSet = (v) => { try { sessionStorage.setItem(SESSION, v); } catch { /* private mode */ } };
 
   // ------------------------------------------------------------ crypto
+  // The site's private key is wrapped once for each family password; any of
+  // them opens it, so try them all at once.
   async function unwrap(password) {
-    const { kdf, wrapped } = S.cfg;
     const base = await crypto.subtle.importKey('raw', enc.encode(normalizePassword(password)), 'PBKDF2', false, ['deriveKey']);
-    const kek = await crypto.subtle.deriveKey(
-      { name: 'PBKDF2', hash: kdf.hash, salt: b64(kdf.salt), iterations: kdf.iterations },
-      base, { name: 'AES-GCM', length: 256 }, false, ['unwrapKey'],
-    );
-    return crypto.subtle.unwrapKey('pkcs8', b64(wrapped.data), kek, { name: 'AES-GCM', iv: b64(wrapped.iv) },
-      { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+    const entries = S.cfg.keys || [{ kdf: S.cfg.kdf, wrapped: S.cfg.wrapped }];
+    return Promise.any(entries.map(async ({ kdf, wrapped }) => {
+      const kek = await crypto.subtle.deriveKey(
+        { name: 'PBKDF2', hash: kdf.hash, salt: b64(kdf.salt), iterations: kdf.iterations },
+        base, { name: 'AES-GCM', length: 256 }, false, ['unwrapKey'],
+      );
+      return crypto.subtle.unwrapKey('pkcs8', b64(wrapped.data), kek, { name: 'AES-GCM', iv: b64(wrapped.iv) },
+        { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+    }));
   }
   async function open(privateKey) {
     try {

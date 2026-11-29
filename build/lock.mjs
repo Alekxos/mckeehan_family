@@ -62,8 +62,7 @@ export async function lockSite(OUT, lockPath) {
   fs.writeFileSync(path.join(OUT, 'lock.json'), JSON.stringify({
     v: 1,
     keyId: lock.keyId,
-    kdf: lock.kdf,
-    wrapped: lock.wrapped,
+    keys: (lock.keys || [{ kdf: lock.kdf, wrapped: lock.wrapped }]).map(({ kdf, wrapped }) => ({ kdf, wrapped })),
     ek: ek.toString('base64'),
     manifest: manifestFile,
   }));

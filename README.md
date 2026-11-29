@@ -104,18 +104,24 @@ well-behaved bots to stay away.
   stories, photos and portraits) with AES-GCM, using a fresh key for each build,
   and saves the files under `x/` with random names. Only the page shell, app
   code and styles stay readable, and they hold no family data.
-- `content/lock.json` holds a public key and the matching private key in
-  wrapped form (PBKDF2-SHA256, 600,000 rounds). Builds use the public key, so
-  rebuilding and publishing never needs the password. The password itself is
-  not stored anywhere in this repository.
+- `content/lock.json` holds a public key and the matching private key,
+  wrapped once for each family password (PBKDF2-SHA256, 600,000 rounds). Any
+  of the passwords opens the site. Builds use the public key, so rebuilding
+  and publishing never needs a password. No password is stored anywhere in
+  this repository.
 - `web/lock.js` shows the password screen, unwraps the private key in the
   visitor's browser, and decrypts files as the app asks for them. Capitals and
   spaces in the password do not matter. "Keep this device unlocked" remembers
   the key in the browser until the lock button in the header is pressed.
-- To change the password: `SITE_PASSWORD='new password' node tools/set-password.mjs`,
-  then rebuild and publish. Every device then needs the new password.
+- Managing passwords (then rebuild and publish):
+  - add one: `SITE_PASSWORD='a current one' NEW_PASSWORD='new one' node tools/set-password.mjs --add`
+  - drop one: `SITE_PASSWORD='the one to drop' node tools/set-password.mjs --remove`
+  - start over with a single password, locking every device out:
+    `SITE_PASSWORD='new password' node tools/set-password.mjs`
 - Anyone can download the encrypted files and guess passwords offline, so the
-  protection is only as strong as the password. A few words together is best.
+  protection is only as strong as the easiest password. A single common word
+  keeps out bots and casual visitors but not a determined person; a few words
+  together is much stronger.
 
 ## Publishing and the custom domain
 
