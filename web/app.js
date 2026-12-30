@@ -41,9 +41,12 @@
   // ------------------------------------------------------------ people helpers
   const fullName = (p) => (p.living ? [p.given, p.surname].filter(Boolean).join(' ') || 'Living' : [p.given, p.surname, p.suffix].filter(Boolean).join(' '));
   const firstName = (p) => (p.given || '').split(' ')[0] || fullName(p);
+  // Dates recorded as about, before or after show that on cards and lists too.
+  const QUAL = { abt: ['abt.', 'about'], bef: ['bef.', 'before'], aft: ['aft.', 'after'] };
+  const yearText = (y, q, short) => (y && QUAL[q] ? `${QUAL[q][short ? 0 : 1]} ${y}` : y);
   function lifespan(p, short) {
     if (p.living) return p.born ? (short ? `b. ${p.born}` : `born ${p.born}`) : '';
-    const b = p.born, d = p.died, dt = p.diedText;
+    const b = yearText(p.born, p.bornQ, short), d = yearText(p.died, p.diedQ, short), dt = p.diedText;
     if (b && d) return `${b} – ${d}`;
     if (b && dt) return `${b} – ${short ? dt.toLowerCase() : 'died ' + dt.toLowerCase()}`;
     if (b) return short ? `b. ${b}` : `born ${b}`;

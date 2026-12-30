@@ -44,6 +44,10 @@ const yearOf = (p, tags) => {
   return null;
 };
 const eventOf = (p, tags) => tags.map((t) => p.events.find((e) => e.tag === t)).find(Boolean) || null;
+// Short form of a date's qualifier for cards and lists ("bef. 1624"); the full
+// wording stays in the person's timeline.
+const QUAL = { ABT: 'abt', ABOUT: 'abt', CAL: 'abt', EST: 'abt', BET: 'abt', BEF: 'bef', AFT: 'aft' };
+const qualOf = (date) => (date?.year && QUAL[date.qual]) || undefined;
 const parentsOf = (id) =>
   people.get(id).famc.flatMap((fid) => [families.get(fid).husb, families.get(fid).wife]).filter((x) => x && people.has(x));
 const childrenOf = (id) => people.get(id).fams.flatMap((fid) => families.get(fid).children);
@@ -321,6 +325,8 @@ for (const id of keep) {
     const d = eventOf(p, ['DEAT', 'BURI']);
     rec.born = b?.date?.year || undefined;
     rec.died = d?.date?.year || undefined;
+    rec.bornQ = qualOf(b?.date);
+    rec.diedQ = qualOf(d?.date);
     rec.diedText = d && !d.date?.year && d.date?.text ? d.date.text : undefined;
     rec.birthPlace = placeRef(b?.place) || undefined;
     rec.origin = rec.birthPlace ? placeIndex[rec.birthPlace].origin || undefined : undefined;

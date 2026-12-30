@@ -57,7 +57,7 @@ export function parseDate(text) {
     const second = rest.split(/\s+AND\s+/)[1];
     pretty = `between ${pretty} and ${second ? parseDate(second).text : '?'}`;
   } else if (label) pretty = `${label} ${pretty}`;
-  return { text: pretty, year, sort: year * 10000 + (month || 0) * 100 + (day || 0), approx: !!qual };
+  return { text: pretty, year, sort: year * 10000 + (month || 0) * 100 + (day || 0), approx: !!qual, qual: qual || undefined };
 }
 
 const EVENT_LABELS = {
