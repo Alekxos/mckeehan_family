@@ -46,3 +46,35 @@ Märet died at Troy on 19 August 1934, and Halvor on 20 June 1946. The Shodene p
 ![Elsie (Shodene) McKeehan](media/elsie_shodene_mckeehan.jpg "[[Elsie Eleanor Shodene (1903)|Elsie (Shodene) McKeehan]].")
 
 **Still to find:** when Halvor left Sweden, and the passenger lists for both of them.
+
+### Sources
+
+The online pages were read in December 2026. Each person in the tree also has a list of the records behind their own facts, and the credit under each picture says where it comes from.
+
+**Records from the time**
+
+- **Märet's birth, 5 January 1869, and her home in Linsell:** the parish household book for 1880 to 1891, [FamilySearch record index](https://www.familysearch.org/ark:/61903/1:1:QLK6-JTY2). Her father Zakri's household is on [the entry for him](https://www.familysearch.org/ark:/61903/1:1:QLK6-JT1V).
+- **Her mother's death, 27 January 1895:** the next household book, [FamilySearch record index](https://www.familysearch.org/ark:/61903/1:1:QLKD-2YGC).
+- **The farm divided, January 1897:** a copy of the *arvskifte*, or division of the estate, in Great Uncle Larry's *Shodene* papers.
+- **Märet's moving certificate:** pictured above, from Larry's binder *The Swedish Connection*, p. 15.
+- **The marriages of 1892 and 1928, the births of the children, and Märet's death:** the handwritten family register, copied in *The Tennessee Connection*, pp. 67–70. One page is pictured above.
+- **Ben's army service, 1 November 1917 to 7 August 1919:** the index of discharge cards at the [Idaho State Archives](https://history.idaho.gov/searchable-indexes/), box 43, where he is "McKeehan, Bennei". The archives hold the card itself.
+
+**Family papers**
+
+- **Halvor's birth and parents:** family group records in the binders *Swedish Genealogy* and *More Swedish Genealogy*, compiled from Swedish parish books.
+- **The change of name, the homestead and the move to America:** the family histories in *More Swedish Genealogy* and the *Shodene* papers.
+- **Halvor's death at Troy or Ephrata:** the family group records disagree, as the story says. [FamilySearch](https://ancestors.familysearch.org/en/LJB5-TTT/) has Latah County, which is where Troy is.
+- **Ben in France and Germany, and his later work:** the timeline made for his 90th birthday, in the Ben and Elsie McKeehan scrapbook.
+
+The binders are kept in the family and are not online.
+
+**Background reading**
+
+- [The journey by Gothenburg, Hull and Liverpool](https://hhogman.se/the-emigrant-journey.htm), by Hans Högman. It also explains the moving certificate.
+- [Swedish emigration to the United States](https://en.wikipedia.org/wiki/Swedish_emigration_to_the_United_States), on Wikipedia.
+
+**Where these come from**
+
+- **FamilySearch** is free. The record indexes linked here open only after you sign in or make an account. The pages of its shared family tree open without one, but anyone can edit that tree, so it is a guide and not proof.
+- **The household books** were kept by the minister of each Swedish parish, who wrote down everyone living on every farm.

@@ -29,3 +29,33 @@ John died at Milligan in 1808. Mary died on her 85th birthday, 15 December 1836,
 ![Rocky Mount, Tennessee](media/stories/rocky-mount-1910.jpg "Rocky Mount in winter, a print by Allen Ross Pittman. The log house in Sullivan County served as the first capital of the territory south of the Ohio River from 1790 to 1792, and is now a museum.")
 
 Their daughter [[Margaret Patton (1773)|Margaret "Peggy" Patton]] married [[Brewer McKeehan (1770)|Brewer McKeehan]], and the McKeehans of this tree descend from that couple twice over. That story is told in *Two paths to Brewer and Peggy*.
+
+### Sources
+
+Little was written about Mary in her own time. Most of her story comes from a booklet of 1980 that drew on what her descendants knew, so this list keeps the records apart from the retellings. The online pages were read in December 2026. Each person in the tree also has a list of the records behind their own facts, and the credit under each picture says where it comes from.
+
+**Records from the time**
+
+- **Peggy Patton's marriage to Brewer McKeehan, 27 May 1794:** Greene County, Tennessee, marriage register, [FamilySearch record index](https://www.familysearch.org/ark:/61903/1:1:XZW2-TX7).
+- **John Patton's oaths of allegiance, 1778 to 1780, and his land claims:** North Carolina land warrants 518, 2334, 2335 and 2556, as listed by the [Sons of the American Revolution](https://sarpatriots.sar.org/patriot/display/266850). We have not seen the papers themselves.
+- **Jefferson on Kings Mountain:** [his letter to John Campbell, 10 November 1822](https://founders.archives.gov/documents/Jefferson/03-19-02-0105), published by the National Archives.
+
+**The main account of Mary's life**
+
+- **Her birth, marriage, two mills, powder, travels and death:** Robert A. Howard and E. Alvin Gerhardt Jr., *Mary Patton, Powder Maker of the Revolution* (Rocky Mount Historical Association, 1980). The family has a scan of it, and it is not online. The stories of the mare and the highwayman are tradition.
+- **The same story in short:** Susan M. Goodsell's article in the [Tennessee Encyclopedia](https://tennesseeencyclopedia.net/entries/mary-mckeehan-patton/), which has the 500 pounds of powder and Andrew Taylor's help.
+- **A different date for John's death:** a published history of the Gourley family, pp. 116–120, says 1817 or 1818, not 1808. Great Uncle Larry's binders hold a copy of those pages.
+
+**Grave and monument**
+
+- **The monument of 1932:** [Historical Marker Database](https://www.hmdb.org/m.asp?m=293726), with its text and a photograph.
+- **Mary's gravestone:** [Tennessee Gravestone Photo Project](https://tennesseegravestones.org/view.php?id=28795).
+
+**Background reading**
+
+- The march and the battle: the [National Park Service](https://www.nps.gov/blri/learn/historyculture/overmountain-men.htm).
+- The site of the powder mill today: the [American Battlefield Trust](https://www.battlefields.org/visit/heritage-sites/mary-pattons-powder-mill).
+
+**Where these come from**
+
+- **FamilySearch** is free, but the record indexes linked here open only after you sign in or make an account. An index is a typed summary of the original, and it can misread a name or an age.

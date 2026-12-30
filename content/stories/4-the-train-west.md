@@ -43,3 +43,29 @@ They lived first south of Pullman, where [[Ralph William McKeehan (1899)|Ralph]]
 Julia died at North Troy on 30 May 1949, and Samuel followed her there on 3 September. He is buried in the Moscow Cemetery.
 
 **Still to find:** the homestead entries for Hartline and Troy.
+
+### Sources
+
+The online pages were read in December 2026. Each person in the tree also has a list of the records behind their own facts, and the credit under each picture says where it comes from.
+
+**Records from the time**
+
+- **Hannah's marriage at Hartline, 1 June 1901:** the certificate in Great Uncle Larry's *Samuel McKeehan* binder, p. 41, pictured in *Two paths to Brewer and Peggy*.
+- **The family in Idaho in the censuses of 1910 and 1920:** both listed on [Samuel's FamilySearch page](https://ancestors.familysearch.org/en/9VCF-BT8/). It places them at Troy, then at Potlatch.
+- **Samuel as a witness at Colfax, July 1893:** courthouse papers described in the family sketch below. We have not seen the papers themselves.
+
+**Family papers**
+
+- **The train, the homesteads, the Timm School and the move to Troy:** the sketch *Sam McKeehan Family in Troy, Idaho*, in Larry's Ben and Elsie McKeehan scrapbook. Most of this story rests on it.
+- **Births, marriages and deaths:** the family group sheets in his *McKeehan Genealogy*, and the family group records in his *McKeehan Hatley* binder. They have Samuel dying at North Troy on 3 September 1949. [FamilySearch](https://ancestors.familysearch.org/en/9VCF-BT8/) has 4 September, at Moscow.
+- **The group picture with the spinning wheel:** one copy has Larry's typed caption. The other, with handwritten names, is in *The Tennessee Connection*.
+
+The binders are kept in the family and are not online.
+
+**Background reading**
+
+- [Whitman County and its railroads and wheat](https://historylink.org/File/7882), from HistoryLink.
+
+**Where these come from**
+
+- **FamilySearch's shared family tree** can be edited by anyone, so it is a guide and not proof. Its pages open without an account.

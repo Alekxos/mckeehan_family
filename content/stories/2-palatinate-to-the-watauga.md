@@ -26,3 +26,32 @@ The story fits a well-known pattern: thousands of German-speaking "Palatines" le
 ![The church at Altdorf](media/stories/altdorf-church.jpg "The village church. Altdorf's church books are the place to confirm the Zimmerle baptisms.")
 
 **Still to find:** Altdorf's church books, a passenger list or South Carolina land record for Johannes, and a gravestone or the 1880 census for Ibby.
+
+### Sources
+
+The Tennessee part of this story rests on records and family papers. The German part rests only on online trees. The online pages were read in December 2026. Each person in the tree also has a list of the records behind their own facts, and the credit under each picture says where it comes from.
+
+**Records from the time**
+
+- **Adam and Hannah's marriage, 5 January 1790, Washington County:** the county record, as printed in a published history of the Gourley family, which Great Uncle Larry copied. Entries from the county marriage index are also attached to [Adam on FamilySearch](https://ancestors.familysearch.org/en/L52G-8V4/).
+- **Ibby in Carter County in the censuses of 1850 and 1870:** both listed on [her FamilySearch page](https://ancestors.familysearch.org/en/KN15-R5P/).
+- **Her grave:** [Find a Grave](https://www.findagrave.com/memorial/29323432).
+
+**Family papers**
+
+- **Ibby's birth, marriage, children and death, and her parents' names:** the family group sheet of Samuel McKeehan in Great Uncle Larry's *McKeehan Genealogy*, and his handwritten pedigree in *The Tennessee Connection*. They are kept in the family and are not online.
+- **One day short of 102:** the Gourley history says so too.
+
+**Online trees, not proved**
+
+- **Adam as Johann Adam Zimmerle of Altdorf:** [FamilySearch](https://ancestors.familysearch.org/en/L52G-8V4/).
+- **His father:** the trees disagree. The family's own file has Johannes Zimmerle, born on 2 May 1726 at Altdorf. [FamilySearch](https://ancestors.familysearch.org/en/GJRT-H13/) has Phillip Lorenz Zimmerle, born on 2 May 1720 at Aichelberg in Württemberg, with no source attached. Both are said to have died on 14 May 1789 in South Carolina, so they are probably meant to be the same man.
+- **Hannah Nowland's birth at Marblehead:** [FamilySearch](https://ancestors.familysearch.org/en/2FYD-1NW/).
+
+**Background reading**
+
+- [The Watauga Association](https://en.wikipedia.org/wiki/Watauga_Association) and [the Palatines](https://en.wikipedia.org/wiki/Palatines), on Wikipedia.
+
+**Where these come from**
+
+- **FamilySearch's shared family tree** can be edited by anyone, so it is a guide and not proof. Its pages open without an account.
